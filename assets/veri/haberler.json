@@ -1,61 +1,81 @@
 [
  {
-  "id": "a6020ee54c82",
+  "id": "722d4aace7c3",
   "kategori": "kaza",
-  "baslik": "Bandırma'da 8 Araçlı Zincirleme Trafik Kazası Sonucu: 4 Kişi Yaralandı",
-  "kaynak": "Kahta Haber Postası",
-  "tarih": "2026-12-10T22:29:23Z",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR1I1VUNIaEVPaWltUVRjaXY4eDBOa20teEc0UXhfOWF5RHVraVBIbllsWkxFQkE4LWQwYmtXa2tBYjBhOFJ1b0tuc2dJOElIa2lBc3ZWUlFOWkk4a2ZmQVNDU0ZlZ3VOYWtxVGlmdjF2SHE5MTJhenQ2Yy1xM0tYaXBsMjJOSVNES2ZUN3lNUkpFclpTMnF1dk1jLXpkR1BSR2JzMTB4Yy1JTDRINEE?oc=5",
+  "baslik": "Çanakkale'nin Ezine ilçesinde 2 Kişinin Yaralandığı Trafik Kazası Görüntüleri Ortaya Çıktı",
+  "kaynak": "Mersin Haber",
+  "tarih": "2026-12-12T10:57:00Z",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTVjWEJrZE96SVlwbTVGQ2hDUFR2YUtlZUdnbl9JRG9kZW9mNjRvRC1ZV1hlZG1IaVF2R25DbkljMi1HRDFjeDNlYVVYQXRMZ0hfbXJZWTdMbTVOdTBJanRUX3JIck9mZnJwU2E3b3F0RTlVQ3JIZ25uMWxfdHNzQUM2N0dFaDM4RlFZT05yOHhfTkhBU29aQ1FxaGUtdS1fSFY4SHR0dzdCd0FKYlBqZDBRTERTRENybVgzNGdqdE5mU3lPcUxweXZ30gFXQVVfeXFMUFdVMS1oaVpBN0NraE1PN1ZLTWlmQS0yeUhMTTRrbklpZ2hkOENzQTJsS2hlMThOLUJXcDh0V3Y4Zm1TQ1U1WDQ5TlJyMTR1cWF1MTFscTF3?oc=5",
   "ozet": "",
   "gorsel": ""
  },
  {
-  "id": "6b990246fa74",
+  "id": "f9b1974d88ed",
   "kategori": "kaza",
-  "baslik": "Hatay'da korkunç kaza! Karı koca hayatını kaybetti",
+  "baslik": "16 yaşındaki genç evinin önünde ölü bulundu: Trafik kazası geçirdiği iddia edildi",
+  "kaynak": "Cumhuriyet",
+  "tarih": "2026-12-12T10:42:00Z",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaVl3X3NqWHRTa1dvU3FOUFVuaUZ2N2VzTjVFSXpsaGF5eG1JTXVYY1pZT2wyLUpobTBEbGI3Z2lFRHFka1hwX1FucmxPSnBMaHhiemJYQjN3VThUb1V5TlVnYTRKbW01aGFzU1RCS25MMjJoR0dqLTdGbC1EYXFqd2N2WWZkZEcxcThfSzY4TFdiOVpxMHNjblVOUkRnR2tRUWtqeDF3Ukt5TldmRk85ZWFMWHhIVVlvdU9EanpjYnV0aC1w?oc=5",
+  "ozet": "",
+  "gorsel": ""
+ },
+ {
+  "id": "401b85010cd0",
+  "kategori": "kaza",
+  "baslik": "Bursa'da 16 yaşındaki gencin şüpheli ölümü! Sabah saatlerinde trafik kazası geçirmiş",
+  "kaynak": "Bursa Hakimiyet",
+  "tarih": "2026-12-12T10:37:39Z",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV1UzRldobEtOMnVLc05WRFZHOGx4Wnk5QVNVYnZvZmVsVzFNc0hxNVgwVk5jUGpfaWVtcmI4bjdQMGFxOThXVG5zWndxV293RHdaRzBkSF91cHlXRHVUaUFwVGJRa1ZhWkU3ZG11OVktcG54S2JGSWdfeUxNQUQwX1JlQThMM3N4RzBJQUI4YUVJLVlSMlNXaFdPS2FlT2YwaWdSMVBESnc0STFaV0Z3SDdLUWczbDlLM3hNTUVTLTRHOG9UdFpmcTl2OA?oc=5",
+  "ozet": "",
+  "gorsel": ""
+ },
+ {
+  "id": "8227569c651c",
+  "kategori": "kaza",
+  "baslik": "Sabah trafik kazası geçiren 16 yaşındaki genç evinin önünde ölü bulundu",
+  "kaynak": "Ulusal Kanal",
+  "tarih": "2026-12-12T10:34:26Z",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVzNsNy1qQUduZEFHeWhPYXhWanRaNHRwdDdmSVRTR3lqR3pLSHp4S3UxMWFfX19pQ0cyVmhYY244VDNrVmk1aUJuQjJEdS10Y0FfVGRDc3FnWjljU0l1ZHV0Z24wbWUyWVhQdWFqb1h6S01oVFRVUWZISWdXZnhfRFIzR2xodWdxRHVLdWM2aVBSSGtnYk8xMWYzaDlkak02QWt6WGZVbmxfZ3VrSEQ3VQ?oc=5",
+  "ozet": "",
+  "gorsel": ""
+ },
+ {
+  "id": "fc62c83b7677",
+  "kategori": "kaza",
+  "baslik": "Evinin önünde ölü bulundu",
   "kaynak": "Habertürk",
-  "tarih": "2026-12-10T22:19:06Z",
-  "url": "https://www.haberturk.com/gundem/hatay-da-korkunc-kaza-kari-koca-hayatini-kaybetti-3934070",
-  "ozet": "Hatay Kırıkhan'da kanal temizleme aracının çarptığı otomobil, demir yığına döndü! Korkunç kazada otomobildeki karı koca hayatını kaybetti",
-  "gorsel": "https://im.haberturk.com/l/2026/12/11/ver1796941106/3934070/jpg/1920x1080"
+  "tarih": "2026-12-12T10:34:07Z",
+  "url": "https://www.haberturk.com/son-dakika-haberler-bursada-16-yasindaki-genc-evinin-onunde-olu-bulundu-3934443",
+  "ozet": "Bursa’nın Yenişehir ilçesinde 16 yaşındaki Ali Can Demircan, evinin önünde hayatını kaybetmiş halde bulundu. Sabah saatlerinde trafik kazası geçirdiği öğrenilen gencin ölümü şüpheli bulunurken, olayla ilgili soruşturma başlatıldı",
+  "gorsel": "https://im.haberturk.com/l/2026/12/12/ver1797071623/3934443/jpg/1920x1080"
  },
  {
-  "id": "3a7fc9e39e9a",
-  "kategori": "kaza",
-  "baslik": "Denizli'de trafik kazası: 1 ölü, 1 yaralı",
-  "kaynak": "Haber7",
-  "tarih": "2026-12-10T21:01:00Z",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTUl3MU55YlJfSlcxM3VUaDZENXNQbHpGMEk1aEFDVi1jYWxONWctNnhLRnNnMUVtYWkxS1dydlBUdV93b2xTSHBvV0QwcU93SV9VVjhFZDhkZURSQWhPVy0yYnVTcEVIRko5VGQ4Tnl6YUpXOW83dnFuX2hCZk1aUWhndmJkSTQ?oc=5",
-  "ozet": "",
-  "gorsel": ""
- },
- {
-  "id": "13b64c7fce36",
-  "kategori": "kaza",
-  "baslik": "Erzurum’da feci trafik kazası! Jandarma uzman çavuşlar Batuhan Şanlı ve Berkay Ateş hayatını kaybetti",
-  "kaynak": "Haberton",
-  "tarih": "2026-12-10T20:54:16Z",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ004WWlQb2FUYldFZ0dXRlR2Z09CR0RiVF9CNDFoVVRJZlhvOFJxNlNTVUJWRDRfbTlfQkp5QXJQdGF3eFc0NFlZZHlpT0RhbnFBaTJTWF9tcWVuNDNjMWRneU1JdnRNUEtNdlJKZ1BQYnRZRXotZU9QTHBHN1lCVXlBQ25EenRyUW1pWnJ4M2QzbjFOQUZxTTg2NUVOVHlZSG96MmprMWJFSEpvQk50RXUwUWU0XzJoYTJqdFhR?oc=5",
-  "ozet": "",
-  "gorsel": ""
- },
- {
-  "id": "b947e5e10250",
-  "kategori": "kaza",
-  "baslik": "Arnavutköy’de 2 hafriyat kamyonu çarpıştı: 2 yaralı",
-  "kaynak": "Hürriyet",
-  "tarih": "2026-12-10T20:51:00Z",
-  "url": "https://www.hurriyet.com.tr/gundem/arnavutkoyde-2-hafriyat-kamyonu-carpisti-2-yarali-43409815",
-  "ozet": "Arnavutköy’de 2 hafriyat kamyonu çarpıştı. Kazada yaralanan 2 şoför hastaneye kaldırıldı.",
-  "gorsel": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1b10c69a7be0d9c9fa8ff3.jpg"
- },
- {
-  "id": "8071dc050d30",
+  "id": "f9cb033a9448",
   "kategori": "mevzuat",
-  "baslik": "2027 Trafik Cezaları Zamlanıyor: Bazı İhlallerde Ceza 255 Bin TL’yi Aşacak",
-  "kaynak": "Muğla Gazetesi",
-  "tarih": "2026-12-07T20:51:31Z",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY0c2NGdiVHc2eVE2M1ZkZGhETDQ1UlpXOEx6SVZWc1MxRHZHaGU4MDNUQmFra3pMUnpUMktQLUxMZjBPWGI0SGItaTRMSk5zS09xR2lZWkRTS3JlVUoyclloQUJsTWMzdDA5T1FoSU9pOUJQY0VMWnlDYThtMlFjc25FQWR0X2h6TGYxbzcwOVhaWFZaS0J1bTQ3NjE5Z2dUajVUMnMwcjlGMTRBeGZGcXBrT3gxci1senVXdA?oc=5",
+  "baslik": "Zafer Çakmaklı’dan trafik cezaları ve vergi yüküne tepki:",
+  "kaynak": "Haber71.Net",
+  "tarih": "2026-12-12T09:15:20Z",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNnRFSWN2MGNMc0c1NDM0X0JULUVZMXFqVDdOUFZhQmNBSjh1YnIyQWk2aVhhMURrQkRpaG5kY3M1amZ6Tnd5Nk5VR2JIdmRMTEdMckJFOEZ6dTZvemJ5aDU5WHdvMEtlYUppRDgwbGlNQk9hOE45a3VUMEdSdk82dWdDYUhXNWs?oc=5",
+  "ozet": "",
+  "gorsel": ""
+ },
+ {
+  "id": "fc06343fd1e3",
+  "kategori": "mevzuat",
+  "baslik": "Araç sahiplerini ilgilendiren yeni düzenleme: Trafik ve kaskoda hasar reformu",
+  "kaynak": "İstanbul Ticaret Gazetesi",
+  "tarih": "2026-12-11T18:11:47Z",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMDFiU0FRNWNXVExLRzJDLUlzUkFQZHpGcTF5c1pxVmVJN2F3UEtmNWMyYmhyMUtWVS1KU3p2WUU3Q3JBak10QWdFUDNMWkl1OTFCLXM4bnFLMUFJdEUzQkJBRW1YLUxYZlhlbmllMjlrS2JQTjBxSnI1VnpRVmlUN2RsLWM3ZmItSThieVJ3dEJtYWQ1al9VTWFiY29mR1UySVVqNXpSdFVjX1dBTjN5eV9R?oc=5",
+  "ozet": "",
+  "gorsel": ""
+ },
+ {
+  "id": "54373766a110",
+  "kategori": "mevzuat",
+  "baslik": "2027 trafik cezaları belli oldu! En yüksek ceza 230 bin tl",
+  "kaynak": "Bodrum Sıcak Haber",
+  "tarih": "2026-12-07T18:05:18Z",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSHNmd2xldTE5UTgtV093TVRxemJVSTA3TVNHSVdBVEZSdk8wdVdlemZmZDR6ekcxeF9Ib3V0Sld2eEViVkNvOUhSdWJ6VlZfMXdVdG12TXNFVHJzXzBwelhJLXhoZ0pLdVUwZ01LRjRwOW9WSmFfMlBYMi1vT0pXaGYyeTJ0bUpYWUpRZkh5Nk1Wb2VwRGpoaWVKUDdkUQ?oc=5",
   "ozet": "",
   "gorsel": ""
  },
@@ -74,28 +94,8 @@
   "kategori": "mevzuat",
   "baslik": "Vergi borcu ve trafik cezalarına taksit düzenlemesi: Başvuru şartları açıklandı",
   "kaynak": "Cumhuriyet",
-  "tarih": "2026-12-03T07:23:00Z",
+  "tarih": "2026-12-03T08:00:00Z",
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObEdhX2xodHRuTG1RVVdLNTRWS0pnQ0dtTjNza3hkeUxtNGhSb0hvMU9adDNYMWozdDFxRFlLSHktNy1TanFhWXNfNHhiUkVBbXFJd0t1aFU4dGVYVTU4MXdHd3BheHVFLUdBcGJIeVBMUFZlZl84UWhwTXpWRDAtV2tkNFpibFZDNVZOUWNFbGpiTWYxaVFSbUpqOVhVNlR2X1JLSE1qb2FZRnVWTXV0eXVDR3ZpS3NqTkRDUDFCUUV2Zw?oc=5",
-  "ozet": "",
-  "gorsel": ""
- },
- {
-  "id": "914ab15b260e",
-  "kategori": "mevzuat",
-  "baslik": "Vergi borçları ve trafik cezalarına 72 aya kadar taksit imkanı",
-  "kaynak": "Gazete Oksijen",
-  "tarih": "2026-12-03T06:06:00Z",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYmR2bE14S20yY1M4YUZiNks4T1dsTlpGUnEyT3h1WkIyRHVQcXhNMUdyd2pnaThwck5fWkxRbW5ra2p3QThidVlGaGdaQUlVN0dlTWRpTW5jcDhVQVlQRFNkTFA0T0pNaGxJNWt6alRabmVJYm0zUTFrVGx3NnE1enRWN1piVlQzdDFSR3RqRjRRNXJHT1RhaEhMZU5JZU9BaUJkX1RldVdoVFY1ZzJKTXZR?oc=5",
-  "ozet": "",
-  "gorsel": ""
- },
- {
-  "id": "0dd793329dc9",
-  "kategori": "mevzuat",
-  "baslik": "Trafik Cezası Ücretleri: 2026 Güncel Trafik Cezaları Listesi",
-  "kaynak": "BirGün Gazetesi",
-  "tarih": "2026-12-01T11:47:00Z",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUGl0VFF3X0FjR2xIV2xnaEg4aGZNNGJJUVJvcGR2dkFPWWNqYzBTRzB0cjZiWktYbmhXSE9uc3BOZ0tUZmNFM05XR2dSQTJXdWE5MGNxVWlSTkZEanVndkdCVnJpVzVYS1hReG5EZ2FNcEVLODRkeW16YXptcXlMM2gzNEcxd2tQZnRZdTRjZWxiendtQTFidjJLWQ?oc=5",
   "ozet": "",
   "gorsel": ""
  }
