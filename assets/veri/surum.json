@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-14T07:52:06Z",
- "sonKontrol": "2026-12-14T07:52:06Z",
+ "guncelleme": "2026-12-15T05:04:56Z",
+ "sonKontrol": "2026-12-15T05:04:56Z",
  "dosyalar": {
   "cezalar_2918.json": {
    "sha256": "8fb5f96bfd333c14109662af17bdece16577af26df2225774b4fb98eeb647ad3",
@@ -15,8 +15,8 @@
    "boyut": 3374
   },
   "haberler.json": {
-   "sha256": "2015a003fe24963f35001fb20391cc21b34f974df1ca7509765830e8c744e290",
-   "boyut": 5633
+   "sha256": "0ba37363b57ab38653cbfe270651b10e7212e6b1a7329791e201f60084f205c1",
+   "boyut": 5533
   },
   "icerik.json": {
    "sha256": "bc1ee9e11d8ee6f0a117c68544c71aee800371c62056184a8bff7e1efa0ba0ee",
@@ -135,6 +135,6 @@
    "boyut": 583420
   }
  },
- "haberZamani": "2026-12-14T07:52:06Z",
- "kitaplikZamani": "2026-12-13T17:39:09Z"
+ "haberZamani": "2026-12-15T05:04:56Z",
+ "kitaplikZamani": "2026-12-15T05:04:56Z"
 }
