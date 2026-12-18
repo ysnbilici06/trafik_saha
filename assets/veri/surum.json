@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-18T06:34:14Z",
- "sonKontrol": "2026-12-18T06:34:14Z",
+ "guncelleme": "2026-12-18T22:46:48Z",
+ "sonKontrol": "2026-12-18T22:46:48Z",
  "dosyalar": {
   "cezalar_2918.json": {
    "sha256": "8fb5f96bfd333c14109662af17bdece16577af26df2225774b4fb98eeb647ad3",
@@ -11,8 +11,8 @@
    "boyut": 9869
   },
   "duyurular.json": {
-   "sha256": "014a64a2bd66fb922d86ecbf2ec8c076d7167eaa4abf2137a3212d8c148b26ee",
-   "boyut": 3374
+   "sha256": "7eab76512086443f36ec84af2e1b46b5c7d5ab547b9c97b852e02b87e5cb92ce",
+   "boyut": 3752
   },
   "haberler.json": {
    "sha256": "af82d7192f8a5eadc3c22a6ab3a3a281e40ec499d72df7403077f4e17cbb3879",
