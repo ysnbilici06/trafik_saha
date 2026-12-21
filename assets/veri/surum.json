@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-20T06:18:10Z",
- "sonKontrol": "2026-12-20T06:18:10Z",
+ "guncelleme": "2026-12-21T08:52:23Z",
+ "sonKontrol": "2026-12-21T08:52:23Z",
  "dosyalar": {
   "cezalar_2918.json": {
    "sha256": "8fb5f96bfd333c14109662af17bdece16577af26df2225774b4fb98eeb647ad3",
@@ -11,12 +11,12 @@
    "boyut": 9869
   },
   "duyurular.json": {
-   "sha256": "7eab76512086443f36ec84af2e1b46b5c7d5ab547b9c97b852e02b87e5cb92ce",
-   "boyut": 3752
+   "sha256": "5cd659279d5abd6750c5c772168880acc7af28a1427cc6f6db7072a800642cc0",
+   "boyut": 4679
   },
   "haberler.json": {
-   "sha256": "e18b50ef16df11e23101d1530122192efff6c60d0fc4f10244219531cac8147c",
-   "boyut": 5715
+   "sha256": "914eea6bb5775203d297d2197048b96597c17bfb29f34da487b11114f40aa0b3",
+   "boyut": 5941
   },
   "icerik.json": {
    "sha256": "bc1ee9e11d8ee6f0a117c68544c71aee800371c62056184a8bff7e1efa0ba0ee",
@@ -71,8 +71,8 @@
    "boyut": 309057
   },
   "mevzuat_kty.json": {
-   "sha256": "96d04c5c4cad67ca409a93efc34eb709ec74e1d04c572ab9785cee86981884d2",
-   "boyut": 402360
+   "sha256": "83ac74b5e0ac6c9a9440335bbe7928b321d0d7c33830110183f10533fe70b5a6",
+   "boyut": 402528
   },
   "mevzuat_motosiklet-tip.json": {
    "sha256": "e57cf3661ebe9bc2a253ab884059c80d823e89a653567863f22d55f1b0b1cc95",
@@ -111,8 +111,8 @@
    "boyut": 101658
   },
   "mevzuat_tescil.json": {
-   "sha256": "4204314a669d76834c946a7e7585e22f432cf8cb7d1f29ab11bb1f206f08d1fe",
-   "boyut": 144526
+   "sha256": "23e2ca9f0a0cab6011eaced460e8db0a4a90f2c2cba0c8eba7eb405104845c80",
+   "boyut": 145074
   },
   "mevzuat_tutanak.json": {
    "sha256": "bde024479859fb4724e0bd95cf4d98ffa4b09ce611ef48ceadc5e35e19299a81",
@@ -135,6 +135,6 @@
    "boyut": 583420
   }
  },
- "haberZamani": "2026-12-20T06:18:10Z",
- "kitaplikZamani": "2026-12-19T07:53:23Z"
+ "haberZamani": "2026-12-21T08:52:23Z",
+ "kitaplikZamani": "2026-12-21T08:52:23Z"
 }
