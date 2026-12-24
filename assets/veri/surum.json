@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-23T09:57:32Z",
- "sonKontrol": "2026-12-23T09:57:32Z",
+ "guncelleme": "2026-12-24T10:20:34Z",
+ "sonKontrol": "2026-12-24T10:20:34Z",
  "dosyalar": {
   "cezalar_2918.json": {
    "sha256": "8fb5f96bfd333c14109662af17bdece16577af26df2225774b4fb98eeb647ad3",
@@ -11,12 +11,12 @@
    "boyut": 9869
   },
   "duyurular.json": {
-   "sha256": "c6a68444a280f0d26325049fc63a49436175a5e1ff419dbb4c4b14c2ddb0fae6",
-   "boyut": 5537
+   "sha256": "aa681f370f1874378d71e7b71563c152c7e480d4ca537ec75ce3e7da2bb600ec",
+   "boyut": 5992
   },
   "haberler.json": {
-   "sha256": "ac4b8aa6de88a8cf2b6ce043b45822558b084144508214fa095eeeb3e070eaad",
-   "boyut": 5902
+   "sha256": "371024e8ba7a2bb499a1955048aa62db980ab3a221a392b54456cfc6d9c21b80",
+   "boyut": 5815
   },
   "icerik.json": {
    "sha256": "bc1ee9e11d8ee6f0a117c68544c71aee800371c62056184a8bff7e1efa0ba0ee",
@@ -55,8 +55,8 @@
    "boyut": 52466
   },
   "mevzuat_icisleri-trafik.json": {
-   "sha256": "dbbecabd24de903bfcd87e6712a12e0b63ebc46125e09f8f4e503f5ee7b7215f",
-   "boyut": 14806
+   "sha256": "ac31f8ee872a8d56a2d859bcecfe50f7a98bb46cc59fb74f65559fac4387580b",
+   "boyut": 15072
   },
   "mevzuat_isaretler.json": {
    "sha256": "9a06dae34069a5068facdfec0c3278f9f9a6a373076c07259ccb1720ed3cf42e",
@@ -135,6 +135,6 @@
    "boyut": 583420
   }
  },
- "haberZamani": "2026-12-23T09:57:32Z",
- "kitaplikZamani": "2026-12-22T16:44:56Z"
+ "haberZamani": "2026-12-24T10:20:34Z",
+ "kitaplikZamani": "2026-12-24T10:20:34Z"
 }

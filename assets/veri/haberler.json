@@ -1,13 +1,93 @@
 [
  {
-  "id": "c2b06d1a48fd",
+  "id": "0b34cf030266",
   "kategori": "kaza",
-  "baslik": "Konya’da 4 can kayıplı kazanın güvenlik kamerası görüntüleri çıktı",
-  "kaynak": "Hürriyet",
-  "tarih": "2026-12-23T09:47:13Z",
-  "url": "https://www.hurriyet.com.tr/gundem/konyada-4-can-kayipli-kazanin-guvenlik-kamerasi-goruntuleri-cikti-43424118",
-  "ozet": "Konya’da dün akşam otomobilin ağaca çarptığı kazada Hamza Altuntaş, Havva Altuntaş, Adnan Altunbaş ve Rukiye Ergüven yaşamını yitirdi. Feci kazanın görüntüleri ortaya çıkarken inceleme sürüyor.",
-  "gorsel": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2b98369a7be0d9c9fade2c.jpg"
+  "baslik": "Van'da kaza! Otobüs devrildi: 13 yaralı",
+  "kaynak": "CNN Türk",
+  "tarih": "2026-12-24T10:21:35Z",
+  "url": "https://www.cnnturk.com/turkiye/vanda-kaza-otobus-devrildi-13-yarali-3511617",
+  "ozet": "Van'ın Gevaş ilçesinde kontrolden çıkan yolcu otobüsünün devrilmesi sonucu 13 kişi yaralandı. Çok sayıda ekibin müdahale ettiği kazada araç içerisinde sıkışan sürücü kurtarıldı. Hastaneye kaldırılan yaralılardan birinin sağlık durumunun ciddiyetini koruduğu öğrenildi.",
+  "gorsel": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b2cc7e9d00fdac265852ec6.jpg"
+ },
+ {
+  "id": "654c28fa0b1d",
+  "kategori": "kaza",
+  "baslik": "Mersin Tarsus'ta Şelale Mevkiinde Zincirleme Trafik Kazası Oldu",
+  "kaynak": "Mersin Haber",
+  "tarih": "2026-12-24T09:05:28Z",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPamxGUEZYOXlONlB1dG9YaUV5Z3BvMUY3elVKOXZpRjNTTDdPdDhZaE9iVmVTTm92Y1F3aGNaZFotYVRRVWkxOWpFZ3I0MFAySVRYYlBrdTFKc0VoejhtM2thbnVfNXZQWEUwSHZPTngxeU5QWnNqbE50X3BfV0UzVUFHb0R0Y2FJNnd0R0lINXpJWFJvMW1QS0pobnFYMFktQ1ZSUnV30gFXQVVfeXFMTjBicUx3TTJFa2FQeXJOT2U2VTBfRHV0eGIxYVBnSDJxcUV5SzNINnVCdTdrbWFEZE1Jb3VRR2xjMDRJY2dCWElBeVFYUzFqMzg3UElzcGZJ?oc=5",
+  "ozet": "",
+  "gorsel": ""
+ },
+ {
+  "id": "4ad63fc9e224",
+  "kategori": "mevzuat",
+  "baslik": "2027 trafik cezaları ne kadar oldu? Kırmızı ışık, hız, telefon, alkol ve ehliyetsiz araç cezası listesi",
+  "kaynak": "Sporx.com",
+  "tarih": "2026-12-24T08:49:54Z",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLUN5TTBBTkoySUpTSElpb0k3QWJub0tUcVFiYjItSVlDXzB2d1MyaVNJc3JXcWkxZDhzbWZyQ0JtV2tFaHptLUhGLUFZdUNDQXhiVWFwb1NOWm52THdHdVNPVjk1c1JCcEJ2Qzg5S2lSTVpyMUtFWVV5ZDJjdUsxRUwtY1FrSnY2RS04aUhYczVDQzBmOUd0NFJIaGN3eDVXLXpKcjdJZnFVY0M0bjE3dXp0WnRqS1Jhd3lKSFVrVzBfQ2R6ZVFuRGFQYnpMc1NaNEhr?oc=5",
+  "ozet": "",
+  "gorsel": ""
+ },
+ {
+  "id": "a15b1669aa3e",
+  "kategori": "mevzuat",
+  "baslik": "Otoyollarda Trafik Denetimi Değişti! 2026 Yeni Düzenleme",
+  "kaynak": "Yeni Şafak",
+  "tarih": "2026-12-24T08:23:05Z",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbWRqUnFoTUVkQnJlYnJ0ZkVGd19vVzV3dmlhQzcwOFVRREYtSllNWkhyb3EyNURNSm5MRWx6aEtoYlNBZlEtZU9mcnY2SFpCUElxVmxKVzd3RUNmTHdqdkR4cTNjNmU4dFdMMnY2cVRPNlB6VnFWbDF6Y1ZuallVRU53MUZmWjRyS1lBUTJQRGc5X3I0T0s5cDdlMHp0OU9VVElGaQ?oc=5",
+  "ozet": "",
+  "gorsel": ""
+ },
+ {
+  "id": "6aef7eca7d63",
+  "kategori": "kaza",
+  "baslik": "Erzurum Palandöken'de İki Otomobilin Çarpışması Sonucu 2 Yaralı",
+  "kaynak": "Mersin Haber",
+  "tarih": "2026-12-24T08:17:00Z",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZHFRcVYwVlhPOEFUZ1VMSVZoajliRkx1YjZCQWoydS1BNlloQkZQS2hTMkZLOUY4bWZtNHMxT2xtTGVtWk43alRPaDlkUTQ3UzBHV29UT056bVpWSTVMdWdFRDBQZVJaa2gxN1Nsd2c2UkJwQ1Q2ZGFOVEFlT2pmSjVrUnlLbS1SaHkxcWpKZk1zN3MwNnJoR3pHcGFrWGg0ckJqSmFR?oc=5",
+  "ozet": "",
+  "gorsel": ""
+ },
+ {
+  "id": "99f6b703461f",
+  "kategori": "kaza",
+  "baslik": "Erzurum’da kavşakta trafik kazası: 2 yaralı",
+  "kaynak": "İhlas Haber Ajansı",
+  "tarih": "2026-12-24T08:14:44Z",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWU5WnJLU1dzYjlTSlBMSXNRV1JHRTZrc0NTM0YyNDBvYnhaT0RUNXVyZmcwR1JOVGh2SEVTUmQwX0syZDJwTkhhSklYNFVhQU5kZDZYVjBhV0tXMDBmQmlnR2phNDQ2emlPVXU5UUlBb1lfRDBpaXJlYjdjb1NicjRQY05RQ0w2MEtaT2FrbHZGR2kwZ21qNw?oc=5",
+  "ozet": "",
+  "gorsel": ""
+ },
+ {
+  "id": "471b75d9d449",
+  "kategori": "kaza",
+  "baslik": "Karaman Merkez'de Otomobil ve Motosiklet Çarpıştı, 1 Yaralı",
+  "kaynak": "Mersin Haber",
+  "tarih": "2026-12-24T07:49:00Z",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQzBaeXI5alRWUFRzQ3BmNUNOeTJKeEJjWlNYcUZfRTFMMFRpbnpCSFI5LThURVJiTEtseXNaNGw1OXp1MWJUVXp4cmRxWG9vZUFqZ0xWM21CYWZucmFIRnY3UnQyMDk4SjRzNThiWDlUMmt3UkFfR1pGRjQ3UEFZMUZEb0ZRVTFUUXlqN1IwLW9CYnNSMWlLSU9ZNUs5akHSAVdBVV95cUxPLXVVYm1NNEV4dkhwWkdCaTlfbktrVGF6WU5rUzREZkdKZUlSU0tJb3hGeFVvbzFicVBKczNKaklJdGVycnQxTG9CZFhEQmExMVdpa1Z6Snc?oc=5",
+  "ozet": "",
+  "gorsel": ""
+ },
+ {
+  "id": "d5c33e9aacca",
+  "kategori": "mevzuat",
+  "baslik": "2027 trafik cezaları belli oldu: Kırmızı ışıkta geçmenin cezası 6 bin 391 TL!",
+  "kaynak": "İnegöl Yerel Haber",
+  "tarih": "2026-12-23T14:28:03Z",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdUFkV3lfczhsbWxBV1N1cDI3d2w0Z0VmVkxRSHBxRXA1eGFNeFNqX0diNHlwczhCYUtnbkkyTVNmWkxaRzhDVG41T09DOHNxMDlrLS04ZV9ObXVMbTBzUWRtaVh0cFpXbVdIai1TTTdreHBkMUFKMnN5ei03MkJoeVh5NVNOWnVrbWhaREZNS3FYMk5kelgxZXNEVmN0c2V4aHZuSE5YSG5UdHFEYWJ5Y3l4OTViYkXSAbwBQVVfeXFMTWotSjJ6UGdHNWpOUURDZDRpZkpJZzFNRVAtNWxNcG9Od3ozNFktakFQQzFQZzhrcHBod0U5aWRCNFhtaEhyeFV0NnF6M2tKVGI5akFpb3VDY3NOeXFEc05YUW5qN1FsSlJUVGZDSDRseFluSjZCZmRPVUlleEVGcWtvN0dTZU5EeTJ6cEd2aGd5RTBPMkcweXZZQzF1c0xTN1Q1VEZ5Tm5kUkZEOWttUl90SGRwZnNsMnFkSDU?oc=5",
+  "ozet": "",
+  "gorsel": ""
+ },
+ {
+  "id": "a0baee6774a0",
+  "kategori": "mevzuat",
+  "baslik": "Basın İlan Kurumu’ndan internet haber sitelerinin trafik ölçümüne yeni düzenleme",
+  "kaynak": "24 Saat Gazetesi",
+  "tarih": "2026-12-23T12:30:00Z",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNanUzZnpWWlUyaVVtLXJuNVFnRnJKWXptaEZQa2NkTVh5R2dqa3BVWnlhN2VZSTU0NnhOU2ZuSXY0TFIxU2JQaHR0SmN2QlVDRkdiUGRWa1l3cjVRdWc2SUxxd3diV1NyRU9HY3NMbndpMk1zcE1TYjVUdFJWdjJQbVRBZWhvSmRuaXdmUVFOdEF3LWhONmVvbVlCV2E3NXU5Nm0xeHd0VEM0dFd5MWRZ?oc=5",
+  "ozet": "",
+  "gorsel": ""
  },
  {
   "id": "8743751e81f6",
@@ -16,86 +96,6 @@
   "kaynak": "Demokrat32.com",
   "tarih": "2026-12-23T09:17:15Z",
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lMm9DYk51OXZoT0N5WW1ieFhXeWdvc2FjWDBfT2c3Q1U5VHozNkNGam9jR09tazVIZ043YW5GN1U0cDU2N3k3VUN1U2dLbkdHdmNneDdwa1k1ZnBOMzEzV2tYWi0tTXc4YzRGSV9hanI?oc=5",
-  "ozet": "",
-  "gorsel": ""
- },
- {
-  "id": "ef5360301510",
-  "kategori": "kaza",
-  "baslik": "Osmaniye Bahçe'de Hafif Ticari Araç ve Pikap Çarpıştı",
-  "kaynak": "Mersin Haber",
-  "tarih": "2026-12-23T09:17:00Z",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVDRQeFVidWo1ZEhuY3ZaOUg0aTBWN1psZkstV1RQaERldVN5cGZJazlEZ2NtSU5La25Vb3Nabk85QzBQWjRLY0xjZ2ZSQ0FUbE9IMFh3WXNmTUpMbEJMMWlBQm0xMGlhejBvSVlqVThrUTZTUXJOZmhvNmpVWFhiNko2bEF1MEU1ZzRrX0ZRcGJrSVN1dFlMT9IBV0FVX3lxTFB2eHU3d1NMekF2UmZ1M0tCVi05TUdVWXZab0dicWppdmhMbDJMdENIZXlBbEFoaXFyV0V0XzYyc3E4VjQ1WnVBUGl2Mmo2OThzRXNXaWNRQQ?oc=5",
-  "ozet": "",
-  "gorsel": ""
- },
- {
-  "id": "6d2de39311ff",
-  "kategori": "mevzuat",
-  "baslik": "2027 trafik cezaları ne kadar olacak? Kırmızı ışık, radar, hatalı park ve ehliyetsiz araç kullanma cezaları değişiyor",
-  "kaynak": "Afyon Postası",
-  "tarih": "2026-12-23T07:50:00Z",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVUdKZ2hOd0Rnc0FXV09QME45YTRaQnpaU3BFcXpmMnpqWm1wYXBORk5vWjhkejgtUzQ2V3F2VDNrbE05Q2Z5ZGFod085SUFHb2p5Ml93bW8yWVNCN0o3ZzVhakN1bm5sU3pXWlZjOGYzbmNzTjJpTXVvSW9qcTNEd25KR2tRczBOenNKaFh0VnBicW94SkpVdEt1dTg4V3RJNHpnY0dENkVBNV9WOURaTlpRS25iVkE0NTNINVhpSW5kQUxkSmt4dEdzTzJaRTZpbDZxNnc5Vk1zSC1ZOUtF?oc=5",
-  "ozet": "",
-  "gorsel": ""
- },
- {
-  "id": "66ee41f5ba1d",
-  "kategori": "kaza",
-  "baslik": "Trafik kazası geçiren vatandaşlara ait kişisel verileri ele geçiren şüphelilere vurgun",
-  "kaynak": "Sabah",
-  "tarih": "2026-12-23T07:10:04Z",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNFlId0tIeWZoQkFTUG1KcnIyN085Z25rOUNNcEprcjljTEpReUxFSUJCN2p2aTRXak1LT0ZjVGxBMXJPV1BnSWlrWktkcG5qckswRkxtcEdoTG1vVHFodjJTNUpncEtFdkZKYnpZNEh0RW5IdWpyMnlicHNGRkFNckV2SzZzMmxaLU1xNTB6V3VaNXVjS01QX2RvV0MtNjVpQlV6Y0tYNFR1amZYb2ZndnVOTEY3X3djM0JGTmZGbU5zYlHSAcYBQVVfeXFMTWFTeW5XeTVIYXBOTjU1eGt4Z01SZHdRMjlBa2xTNnA5ZnZWQU96R0s0VXhYaFNIXzdZRWZjVmZLRlVuSUpjeWNzSmZjemFBVFJLR2EySDg3UkFRWW9jLVZTb1ZEbll3QVo0VXJQcVhiRDBHM1VhWEdGbENtUnNWTnFXV2dyZThfS1RnZUstUmhpaDUwTGdQRDVMR2h5a3pyY3Joa3BRaWJmQWJjSzJJaGxWNWtVcFRidWR4eWlCdlVScmR2Yy13?oc=5",
-  "ozet": "",
-  "gorsel": ""
- },
- {
-  "id": "470f68e4bc27",
-  "kategori": "kaza",
-  "baslik": "Muğla’da Trafik Kazası: 3 Yaralı, 1’inin Durumu Ağır",
-  "kaynak": "Muğla Haber Gazetesi",
-  "tarih": "2026-12-23T07:08:42Z",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX0hMNjgyckZhODdLZWFycEYzUlAwZ1N5dHFhbHVnRHRvdFFRQ3ZLb2xfWk8wMERPU2V0VHhWajdqV2tsMGlib2lQR1J5Sjd5XzRLcVM2eE9uSFZlOGFlM1AzdjM0Q1k3WmdwWDVmUTFOR2JRR3ZvR2JOa05JZHd6U01LMko3QkYxcno5TVJxeDhTZG4weUJ5Tl9DMNIBqwFBVV95cUxNM1FTTHNDeERRdnVTSDlVY0Y5RUVnSWFLY1NHY0MxZ2MwbFIzQjFQSWJ6VHpVbkVESlpxT0VEWnRtcmhwYzE3Yk5WZmM5ajR2ZUJ0X1FkLVdUcFJyT3oxZ3dyRlRyLVhvTTBUck5SVEVxYWpsX2UyMEhrci1RNHg3NEx3Zzhfb0RhbVZtS2hYbXltMUtHTVVVUXA5TzVqYzlsS2I0aW8xTnZnS3M?oc=5",
-  "ozet": "",
-  "gorsel": ""
- },
- {
-  "id": "48d320c00c29",
-  "kategori": "kaza",
-  "baslik": "Konya’da trafik kazası nedeniyle durdurulan tramvay seferleri yeniden başladı",
-  "kaynak": "Konhaber",
-  "tarih": "2026-12-23T06:59:00Z",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeHNkMTB5ZmhmM082SUZsYWl0RmZXMWJxYUNISmtYcktMMk0tNzREQVBYdG5CZ1haUGl2SjROV0pPaFFNdzVGWnJONlNITEF4dlJSVURzOGpCUDVFODBpOVJMVU5LREZPRGdMc2ZMSWxtTEVIdUwxalZvbmU5eXRwWVNwZ1JPeUcxR3RRaW02WTgyQnA3dllwY0VyeUZTb3M5NGE4cU9uMjRmRVI2d3dsVzEyemVoelpkZkE?oc=5",
-  "ozet": "",
-  "gorsel": ""
- },
- {
-  "id": "5b5581781321",
-  "kategori": "mevzuat",
-  "baslik": "2027 MTV, ehliyet, IMEI ve trafik cezaları kaç TL olacak?",
-  "kaynak": "Avrupa Gazete",
-  "tarih": "2026-12-22T23:07:11Z",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORVZXbTBDckQzVGhTT19JUjBnRkp1SWRwdGlzdzZHNmZ5bFQ3eUdYMVBmRjNMZC1hN1oyT0tHam10NnFBLWU2X1NJRGNIM3NoWHpOMExDS0dhczZVVi1GcDdwdTZPMHRNVkRVUVJPQ214bm5pOTFISmdpam5jTkllZUdwYVk0c3RRT245d25n?oc=5",
-  "ozet": "",
-  "gorsel": ""
- },
- {
-  "id": "48bb48a570e3",
-  "kategori": "mevzuat",
-  "baslik": "2027 Trafik Cezaları ve MTV Tutarları Netleşti",
-  "kaynak": "Bayburt Haber",
-  "tarih": "2026-12-21T12:58:26Z",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYnZXdnExSkZmYzZJVWFCcUZ1cXdTaElrNzk4S2ZwZzIyYllhV196MVZlZk1jQUc2MFltZ3ZRd0VXT3R3Tkl3YUYwaF9PZVVlYTdMdjJyc3h0c01DcF9CZlhFRjl3dFR2NXNyQnZxeHowR1NBSlFBQUhBd1RZbS0xbUZibHVsTmc?oc=5",
-  "ozet": "",
-  "gorsel": ""
- },
- {
-  "id": "70019f91c795",
-  "kategori": "mevzuat",
-  "baslik": "Amaç, kasıtsız ve küçük trafik ihlallerine verilen cezaları azaltmaktır.",
-  "kaynak": "Vietnam.vn",
-  "tarih": "2026-12-19T12:03:05Z",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ0FrcmpWQTY5TGpQOTJtdElVX0VNXzg0YTM2MUdLTHJfZnRSWEhLLUJzU3F1SDV1czdndlZUVGxkaGx6X1QwZ1hucngzVjVMeU9XeGRaUEpPTEZqeUlMVnBWZlYyR0p2c0cxUFFIa1A3SS1vOE5MeERFNENtZU9lZC0xdHJTTWp6Z0hQdlhta3VlelY3Qm1wdW5KZVlaQ1RCODRYWWRB?oc=5",
   "ozet": "",
   "gorsel": ""
  }
