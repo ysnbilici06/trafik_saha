@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-25T03:05:01Z",
- "sonKontrol": "2026-12-25T03:05:01Z",
+ "guncelleme": "2026-12-25T22:53:27Z",
+ "sonKontrol": "2026-12-25T22:53:27Z",
  "dosyalar": {
   "cezalar_2918.json": {
    "sha256": "8fb5f96bfd333c14109662af17bdece16577af26df2225774b4fb98eeb647ad3",
@@ -11,8 +11,8 @@
    "boyut": 9869
   },
   "duyurular.json": {
-   "sha256": "aa681f370f1874378d71e7b71563c152c7e480d4ca537ec75ce3e7da2bb600ec",
-   "boyut": 5992
+   "sha256": "91e555acb3197ba3e6f5e651eb5b2924d8f78ab92f11ee4a8dac96f8cdacdb58",
+   "boyut": 6455
   },
   "haberler.json": {
    "sha256": "e1ca58586533537c92670fbbdd19194cdee085bf1b5d020846643a6fbee5ccb4",
@@ -111,8 +111,8 @@
    "boyut": 101658
   },
   "mevzuat_tescil.json": {
-   "sha256": "23e2ab5d2acdc206d931c7df0b4bd9a930746690d79a98ee97fd09967f3cbb0f",
-   "boyut": 146432
+   "sha256": "760ea219e9d10d5d0e6220cb22caeb2bd50f81c1e27f4d3cf920b5e27443a287",
+   "boyut": 146517
   },
   "mevzuat_tutanak.json": {
    "sha256": "bde024479859fb4724e0bd95cf4d98ffa4b09ce611ef48ceadc5e35e19299a81",
@@ -136,5 +136,5 @@
   }
  },
  "haberZamani": "2026-12-25T03:05:01Z",
- "kitaplikZamani": "2026-12-24T10:20:34Z"
+ "kitaplikZamani": "2026-12-25T22:53:27Z"
 }
