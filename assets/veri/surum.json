@@ -1,22 +1,22 @@
 {
- "guncelleme": "2026-12-30T06:23:18Z",
- "sonKontrol": "2026-12-30T06:23:18Z",
+ "guncelleme": "2026-12-31T10:52:44Z",
+ "sonKontrol": "2026-12-31T10:52:44Z",
  "dosyalar": {
   "cezalar_2918.json": {
-   "sha256": "8fb5f96bfd333c14109662af17bdece16577af26df2225774b4fb98eeb647ad3",
-   "boyut": 198107
+   "sha256": "ecfe253654271cb77ee431a63e2349d7098e36ebf98d036e51cb34421a3d7e72",
+   "boyut": 199240
   },
   "cezalar_4925.json": {
    "sha256": "1622f519c84983c0b743c375a82bf35e3ee3cf2b23dd1537281d614a98848b83",
    "boyut": 9869
   },
   "duyurular.json": {
-   "sha256": "91e555acb3197ba3e6f5e651eb5b2924d8f78ab92f11ee4a8dac96f8cdacdb58",
-   "boyut": 6455
+   "sha256": "f6d31c29c6f8db3abb56dad1d0d03732be0040321d91c5f595882f316d17fe75",
+   "boyut": 9624
   },
   "haberler.json": {
-   "sha256": "b77574e77c53064c39823cccb12c534cabb290ac1a43376a2e7f89a14c22299f",
-   "boyut": 5248
+   "sha256": "b4620d9fbeb33adfaa26e9cec6fa4bd8e545fbbac477bf9d1b077cbe04e8f72b",
+   "boyut": 6295
   },
   "icerik.json": {
    "sha256": "bc1ee9e11d8ee6f0a117c68544c71aee800371c62056184a8bff7e1efa0ba0ee",
@@ -27,8 +27,8 @@
    "boyut": 8011
   },
   "mevzuat_2918.json": {
-   "sha256": "2cf9c7399f0b4f7b7d273d5d54cd760ad8fd9c639cc706d98183b1015ab5670d",
-   "boyut": 304665
+   "sha256": "57fce5c2202175dc1a10fb9e2fd383f5b3d17a5cb01af262cba23595aa73d4ab",
+   "boyut": 304663
   },
   "mevzuat_4925.json": {
    "sha256": "7ce668f1f0f9c34496a116c93a3acadbc0c501d7bf625bd79befc951e06ea8c0",
@@ -135,6 +135,6 @@
    "boyut": 583420
   }
  },
- "haberZamani": "2026-12-30T06:23:18Z",
- "kitaplikZamani": "2026-12-29T09:33:48Z"
+ "haberZamani": "2026-12-31T10:52:44Z",
+ "kitaplikZamani": "2026-12-31T10:52:44Z"
 }
