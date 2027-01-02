@@ -1,6 +1,6 @@
 {
- "guncelleme": "2027-01-01T08:17:18Z",
- "sonKontrol": "2027-01-01T08:17:18Z",
+ "guncelleme": "2027-01-02T06:10:10Z",
+ "sonKontrol": "2027-01-02T06:10:10Z",
  "dosyalar": {
   "cezalar_2918.json": {
    "sha256": "ecfe253654271cb77ee431a63e2349d7098e36ebf98d036e51cb34421a3d7e72",
@@ -15,8 +15,8 @@
    "boyut": 9624
   },
   "haberler.json": {
-   "sha256": "a9ec3dda9724fde962ce5b40f74dff7211486530823051263a3106d126afb63d",
-   "boyut": 5768
+   "sha256": "b7adc53b8f7f2810e058a17490be8fe1cfd40ce5c59984fd65ca64fe37a5eebb",
+   "boyut": 4918
   },
   "icerik.json": {
    "sha256": "bc1ee9e11d8ee6f0a117c68544c71aee800371c62056184a8bff7e1efa0ba0ee",
@@ -135,6 +135,6 @@
    "boyut": 583420
   }
  },
- "haberZamani": "2027-01-01T08:17:18Z",
- "kitaplikZamani": "2026-12-31T10:52:44Z"
+ "haberZamani": "2027-01-02T06:10:10Z",
+ "kitaplikZamani": "2027-01-02T06:10:10Z"
 }
